@@ -1,0 +1,8 @@
+my_qwen/
+*.zip
+chroma_db/
+results/
+questions.jsonl
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/

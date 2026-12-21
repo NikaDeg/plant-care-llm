@@ -1,0 +1,10 @@
+torch
+transformers
+peft
+accelerate
+datasets
+sentence-transformers
+chromadb>=1.0,<2
+pydantic
+pandas
+streamlit
